@@ -1,0 +1,250 @@
+{
+  "restaurants": [
+    {
+      "name": "Afsona",
+      "image": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=800&h=600&fit=crop",
+      "rating": 4.8,
+      "cuisine": "O'zbek",
+      "city": "Tashkent",
+      "phone": "+998901234567",
+      "address": "Sharafo'z ko'chasi, 15",
+      "meals": [
+        {
+          "name": "Plov",
+          "price": 15000,
+          "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600&h=400&fit=crop",
+          "description": "An'anaviy o'zbek plovi"
+        },
+        {
+          "name": "Manti",
+          "price": 12000,
+          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&h=400&fit=crop",
+          "description": "Go'sht bilan to'ldirilgan manti"
+        },
+        {
+          "name": "Shurva",
+          "price": 8000,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&h=400&fit=crop",
+          "description": "Issiq go'sht shurvasi"
+        },
+        {
+          "name": "Somsa",
+          "price": 5000,
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop",
+          "description": "Xamir va go'shtli somsa"
+        },
+        {
+          "name": "Non",
+          "price": 2000,
+          "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&h=400&fit=crop",
+          "description": "Tandirdagi issiq non"
+        }
+      ]
+    },
+    {
+      "name": "Plov House",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+      "rating": 4.6,
+      "cuisine": "O'zbek",
+      "city": "Samarkand",
+      "phone": "+998912345678",
+      "address": "Registan meydoni, 5",
+      "meals": [
+        {
+          "name": "Samarkand Plov",
+          "price": 14000,
+          "image": "https://images.unsplash.com/photo-1565299586453-fade42be8325?w=600&h=400&fit=crop",
+          "description": "Samarqand uslubidagi plov"
+        },
+        {
+          "name": "Qabuli Palov",
+          "price": 13000,
+          "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a104?w=600&h=400&fit=crop",
+          "description": "Go'sht va no'xatli palov"
+        },
+        {
+          "name": "Osh",
+          "price": 10000,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&h=400&fit=crop",
+          "description": "Sabzavotli osh"
+        },
+        {
+          "name": "Dimlama",
+          "price": 11000,
+          "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&h=400&fit=crop",
+          "description": "Go'sht va sabzavot dimlamasi"
+        },
+        {
+          "name": "Qatiq",
+          "price": 3000,
+          "image": "https://images.unsplash.com/photo-1488477181946-6428a0291840?w=600&h=400&fit=crop",
+          "description": "Sut mahsuloti qatiq"
+        }
+      ]
+    },
+    {
+      "name": "Shashlik Master",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&h=600&fit=crop",
+      "rating": 4.5,
+      "cuisine": "Qovurma",
+      "city": "Bukhara",
+      "phone": "+998923456789",
+      "address": "Ismail Samani ko'chasi, 22",
+      "meals": [
+        {
+          "name": "Go'sht Shashlik",
+          "price": 12000,
+          "image": "https://images.unsplash.com/photo-1555939594-58d7cb561446?w=600&h=400&fit=crop",
+          "description": "Sho'rvalangan go'sht shashlik"
+        },
+        {
+          "name": "Jigar Shashlik",
+          "price": 10000,
+          "image": "https://images.unsplash.com/photo-1514361798472-4e8f34df7748?w=600&h=400&fit=crop",
+          "description": "Jigar shashlik"
+        },
+        {
+          "name": "Qo'y Go'shti Shashlik",
+          "price": 11000,
+          "image": "https://images.unsplash.com/photo-1555939594-58d7cb561446?w=600&h=400&fit=crop",
+          "description": "Toza qo'y go'shtidan shashlik"
+        },
+        {
+          "name": "Arpa Choy",
+          "price": 8000,
+          "image": "https://images.unsplash.com/photo-1597318519431-e0159a08e64d?w=600&h=400&fit=crop",
+          "description": "Issiq arpa choyi"
+        },
+        {
+          "name": "Salat",
+          "price": 6000,
+          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=400&fit=crop",
+          "description": "Yangi sabzavotlar salati"
+        }
+      ]
+    },
+    {
+      "name": "Pizza Italia",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=600&fit=crop",
+      "rating": 4.7,
+      "cuisine": "Italyan",
+      "city": "Tashkent",
+      "phone": "+998934567890",
+      "address": "Mustaqillik Maydoni, 8",
+      "meals": [
+        {
+          "name": "Margherita",
+          "price": 18000,
+          "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=600&h=400&fit=crop",
+          "description": "Pomidor, pishloq va bazilik"
+        },
+        {
+          "name": "Pepperoni",
+          "price": 20000,
+          "image": "https://images.unsplash.com/photo-1628840042765-356cda07f03e?w=600&h=400&fit=crop",
+          "description": "Pepperoni va pishloq"
+        },
+        {
+          "name": "Quattro Formaggi",
+          "price": 22000,
+          "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&h=400&fit=crop",
+          "description": "To'rt xil pishloqli pizza"
+        },
+        {
+          "name": "Carbonara",
+          "price": 19000,
+          "image": "https://images.unsplash.com/photo-1598866594230-a7c12756260f?w=600&h=400&fit=crop",
+          "description": "Carbonara pasta"
+        },
+        {
+          "name": "Penne Arrabbiata",
+          "price": 16000,
+          "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&h=400&fit=crop",
+          "description": "Achchiq pomidor sousli pasta"
+        }
+      ]
+    },
+    {
+      "name": "Sushi Paradise",
+      "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&h=600&fit=crop",
+      "rating": 4.9,
+      "cuisine": "Yapon",
+      "city": "Tashkent",
+      "phone": "+998945678901",
+      "address": "Navoi Ko'chasi, 12",
+      "meals": [
+        {
+          "name": "California Roll",
+          "price": 25000,
+          "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600&h=400&fit=crop",
+          "description": "Krab, avokado va kunjut"
+        },
+        {
+          "name": "Salmon Nigiri",
+          "price": 22000,
+          "image": "https://images.unsplash.com/photo-1564489551493-e0cb1e40b85b?w=600&h=400&fit=crop",
+          "description": "Salmonli nigiri sushi"
+        },
+        {
+          "name": "Philadelphia Roll",
+          "price": 28000,
+          "image": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=600&h=400&fit=crop",
+          "description": "Losos va krem pishloqli"
+        },
+        {
+          "name": "Tempura Roll",
+          "price": 24000,
+          "image": "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=600&h=400&fit=crop",
+          "description": "Tempura qilingan krevetka"
+        },
+        {
+          "name": "Miso Soup",
+          "price": 8000,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop",
+          "description": "Klassik yapon miso sho'rva"
+        }
+      ]
+    },
+    {
+      "name": "Lagman Center",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop",
+      "rating": 4.4,
+      "cuisine": "Markaziy Osiyo",
+      "city": "Nukus",
+      "phone": "+998956789012",
+      "address": "Alloma Beruni ko'chasi, 30",
+      "meals": [
+        {
+          "name": "Lagman",
+          "price": 9000,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&h=400&fit=crop",
+          "description": "Qo'lda yasalgan lagman go'sht bilan"
+        },
+        {
+          "name": "Noodle Soup",
+          "price": 7000,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&h=400&fit=crop",
+          "description": "Noodle va sabzavot sho'rva"
+        },
+        {
+          "name": "Shurpa",
+          "price": 8000,
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop",
+          "description": "Go'sht va kartoshkali shurpa"
+        },
+        {
+          "name": "Qiyma Palov",
+          "price": 6000,
+          "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600&h=400&fit=crop",
+          "description": "Maydalangan go'shtli palov"
+        },
+        {
+          "name": "Yashil Choy",
+          "price": 1500,
+          "image": "https://images.unsplash.com/photo-1597318519431-e0159a08e64d?w=600&h=400&fit=crop",
+          "description": "Issiq yashil choy"
+        }
+      ]
+    }
+  ]
+}
