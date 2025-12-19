@@ -1,20 +1,21 @@
+import 'package:exam/cubit/login/signup_cubit.dart';
+import 'package:exam/cubit/login/signup_state.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:exam/cubit/login/login_cubit.dart';
-import 'package:exam/cubit/login/login_state.dart';
+
 import 'package:exam/service/validator_service.dart';
 
 import '../../colors/app_colors.dart';
 
-class LoginScreen extends StatefulWidget {
-  const LoginScreen({super.key});
+class SignupScreen extends StatefulWidget {
+  const SignupScreen({super.key});
 
   @override
-  State<LoginScreen> createState() => _LoginScreenState();
+  State<SignupScreen> createState() => _SignupScreenState();
 }
 
-class _LoginScreenState extends State<LoginScreen> {
+class _SignupScreenState extends State<SignupScreen> {
   final TextEditingController _emailController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
   final GlobalKey<FormState> _formKey = GlobalKey();
@@ -29,9 +30,9 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return BlocListener<LoginCubit, LoginState>(
+    return BlocListener<SignupCubit, SignupState>(
       listener: (context, state) {
-        if (state is LoginErrorState) {
+        if (state is SignupErrorState) {
           Navigator.pop(context);
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(
@@ -41,14 +42,14 @@ class _LoginScreenState extends State<LoginScreen> {
               margin: EdgeInsets.all(16),
             ),
           );
-        } else if (state is LoginLoadingState) {
+        } else if (state is SignupLoadingState) {
           showDialog(
             context: context,
             builder: (context) => AlertDialog(
               content: CupertinoActivityIndicator(),
             ),
           );
-        } else if (state is LoginSuccessState) {
+        } else if (state is SignupSuccessState) {
           Navigator.pushNamedAndRemoveUntil(context, '/home', (_) => false);
         }
       },
@@ -151,7 +152,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                         ),
                         SizedBox(height: 16),
-                       Container(
+                        Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(12),
@@ -207,7 +208,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           child: CupertinoButton(
                             onPressed: () {
                               if (_formKey.currentState!.validate() == true) {
-                                context.read<LoginCubit>().login(
+                                context.read<SignupCubit>().signup(
                                   email: _emailController.text,
                                   password: _passwordController.text,
                                 );

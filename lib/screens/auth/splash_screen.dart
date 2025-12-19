@@ -1,9 +1,9 @@
 import 'package:animate_do/animate_do.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:exam/colors/app_colors.dart';
 
 import '../../gen/assets.gen.dart';
-import '../../service/storage_service.dart';
 
 class Splash extends StatefulWidget {
   const Splash({super.key});
@@ -19,18 +19,30 @@ class Splash extends StatefulWidget {
 
 
 class _SplashState extends State<Splash> {
+  
+  Future<void> checkuser() async {
+    await Future.delayed(Duration(seconds: 3));
+    try {
+      final user = FirebaseAuth.instance.currentUser;
+      if (user != null) {
+        Navigator.pushReplacementNamed(context, '/home');
+        
+      }
+      else{
+        Navigator.pushReplacementNamed(context, '/login');
+
+      }
+    } catch (e) {
+      Navigator.pushReplacementNamed(context, '/login');
+
+    }
+    
+  }
   @override
   void initState() {
     super.initState();
-    Future.delayed(Duration(seconds: 3), () {
-      if (StorageService.readData(key: 'email') != null) {
-        Navigator.pushReplacementNamed(context, '/home');
-
-      } else {
-        Navigator.pushReplacementNamed(context, '/landing');
-
-      }
-    });
+    checkuser();
+  
   }
   @override
   Widget build(BuildContext context) {

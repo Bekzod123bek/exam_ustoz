@@ -1,7 +1,6 @@
 import 'package:get_storage/get_storage.dart';
 
 class StorageService {
-  // * write read delete
 
   static Future<void> writeData({
     required String key,

@@ -1,23 +1,29 @@
 import 'package:connectivity_plus/connectivity_plus.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_storage/get_storage.dart';
-import 'package:exam/cubit/login/login_cubit.dart';
+import 'package:exam/cubit/login/signup_cubit.dart';
 import 'package:exam/cubit/search/search_cubit.dart';
 import 'package:exam/router/app_router.dart';
 import 'package:lottie/lottie.dart';
 
 import 'cubit/home/home_cubit.dart';
+import 'firebase_options.dart';
 import 'gen/assets.gen.dart';
 
 
 
 void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
   await GetStorage.init();
   runApp(
     MultiBlocProvider(
       providers: [
-        BlocProvider(create: (context) => LoginCubit()),
+        BlocProvider(create: (context) => SignupCubit()),
         BlocProvider(create: (context) => SearchCubit()),
         BlocProvider(create: (context) => HomeCubit()),
       ],
