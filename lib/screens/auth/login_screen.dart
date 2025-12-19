@@ -1,5 +1,4 @@
-import 'package:exam/cubit/login/signup_cubit.dart';
-import 'package:exam/cubit/login/signup_state.dart';
+
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -7,6 +6,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:exam/service/validator_service.dart';
 
 import '../../colors/app_colors.dart';
+import '../../cubit/signup/signup_cubit.dart';
+import '../../cubit/signup/signup_state.dart';
 
 class SignupScreen extends StatefulWidget {
   const SignupScreen({super.key});

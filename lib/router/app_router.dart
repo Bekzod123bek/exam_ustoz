@@ -19,7 +19,7 @@ class AppRouter {
       case '/details':
         final Restaurant restaurant = settings.arguments as Restaurant;
         return MaterialPageRoute(builder: (context) => DetailScreen(restaurant:restaurant));
-      case '/login':
+      case '/signup':
         return MaterialPageRoute(builder: (context) => SignupScreen());
       case '/home':
         return MaterialPageRoute(builder: (context) => HomeScreen());

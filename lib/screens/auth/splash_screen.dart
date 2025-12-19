@@ -29,11 +29,11 @@ class _SplashState extends State<Splash> {
         
       }
       else{
-        Navigator.pushReplacementNamed(context, '/login');
+        Navigator.pushReplacementNamed(context, '/signup');
 
       }
     } catch (e) {
-      Navigator.pushReplacementNamed(context, '/login');
+      Navigator.pushReplacementNamed(context, '/signup');
 
     }
     

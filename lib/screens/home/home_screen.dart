@@ -35,7 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
           onPressed: () {
             StorageService.deleteInfo(key: 'email');
             StorageService.deleteInfo(key: 'password');
-            Navigator.pushReplacementNamed(context, '/login');
+            Navigator.pushReplacementNamed(context, '/signup');
           },
           icon: Icon(Icons.logout),
         ),

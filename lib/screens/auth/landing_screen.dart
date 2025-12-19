@@ -45,7 +45,7 @@ class LandingScreen extends StatelessWidget {
         
                     InkWell(
                       onTap: () {
-                        Navigator.pushNamed(context, '/login');
+                        Navigator.pushNamed(context, '/signup');
                       },
                       child: Container(
                         padding: EdgeInsets.only(left: 24,bottom: 11,top: 11,right: 24),
